@@ -1,0 +1,18 @@
+let balance=5000;
+let pin=1234;
+let userpin=prompt("enter pin");
+if(userpin==pin){
+    let withdraw=prompt("enter amount")
+    if(withdraw<=balance){
+        balance=balance-withdraw;
+        alert("withdraw successful.balance:"+balance);
+    }
+    else{
+        alert("insufficient balance");
+
+    }
+    }
+    else{
+        alert("wrong pin")
+    }
+}
